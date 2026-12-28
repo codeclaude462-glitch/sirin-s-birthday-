@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sirene's Magical 14th Birthday</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@500;700&family=Aref+Ruqaa:wght@700&family=Tajawal:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="intro" role="dialog" aria-labelledby="introH" data-wrap="0">
+<div class="sky" aria-hidden="true"></div>
+<h2 id="introH" data-t="intro"></h2>
+<div id="scene" aria-hidden="true"><div id="beam"></div><div id="rig"></div></div>
+<p id="tap" data-t="tapGift"></p>
+<div class="chips"><button data-l="0">EN</button><button data-l="1">ع</button><button data-l="2">FR</button><span></span>
+<button data-w="0" data-a="w0" style="--s:linear-gradient(135deg,#ff9cc4,#fff0f6)"></button><button data-w="1" data-a="w1" style="--s:linear-gradient(135deg,#a98ae8,#f6efff)"></button><button data-w="2" data-a="w2" style="--s:linear-gradient(135deg,#4d0f36,#d9538f)"></button></div>
+<button class="btn" id="openBtn" data-t="open"></button>
+<div id="card"><div class="page">
+<p class="line" style="--d:.1s" aria-hidden="true">♕</p>
+<p class="line" data-t="sis" style="--d:.3s"></p>
+<h3 class="line name" id="cardName" style="--d:.6s"></h3>
+<div id="cardLines"></div>
+<div class="line" style="--d:3.2s"><button class="btn" id="enter" data-t="enter"></button><button class="link" id="rewrap" data-t="again"></button></div>
+</div><div class="door a" aria-hidden="true">1</div><div class="door b" aria-hidden="true">4</div></div>
+</div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<nav><a href="#home">Sirene ♡</a><div id="links"></div><select id="lang" data-a="lang"><option value="0">English</option><option value="1">العربية</option><option value="2">Français</option></select></nav>
+<main>
+<section id="home"><p data-t="sis"></p><h1 data-t="hello"></h1><p data-t="welcome"></p><span id="age">13</span>
+<img class="arch" src="assets/castle.webp" data-alt="castle"><br><a class="btn" style="display:inline-block;text-decoration:none" href="#count" data-t="discover"></a></section>
+<section id="count"><h2 id="countT"></h2><p id="msg" aria-live="polite"></p><div id="clock"></div></section>
+<section id="letter"><h2 data-t="letter"></h2><button class="env" data-a="openL" aria-expanded="false">🌹💗🎀</button><p data-t="tap"></p></section>
+<section id="secretS"><h2 data-t="secret"></h2><button class="env" data-a="openS" aria-expanded="false">💛</button><p data-t="tap"></p></section>
+<section id="gallery"><h2 data-t="gallery"></h2><div class="grid" id="grid"></div></section>
+<section id="cake"><h2 data-t="cake"></h2><div id="cakeBox"><div id="candles"></div><div class="tier" style="width:65%">🌹🎀🌹</div><div class="tier" style="width:83%">✨🌸🎀🌸✨</div><div class="tier" style="width:100%">🌹✨🎀✨🌹</div></div>
+<p id="wish" aria-live="polite"></p><button class="btn" id="light" data-t="light"></button><button class="btn" id="blow" data-t="blow" disabled></button></section>
+<section id="fire" class="night"><h2 data-t="fire"></h2><img class="arch" src="assets/fireworks.webp" data-alt="fireA" loading="lazy"><button class="btn" id="party" data-t="party"></button></section>
+<section id="cats"><h2 data-t="cats"></h2><div class="cards" id="catCards"></div></section>
+<section id="gifts"><h2 data-t="gifts"></h2><div class="cards" id="giftCards"></div></section>
+</main>
+<footer><p data-t="sis"></p><button class="btn" id="replay" data-t="again"></button></footer>
+<div id="player"><button id="play" data-a="playL">▶</button><span id="status" aria-live="polite"></span><input id="vol" type="range" min="0" max="1" step=".05" data-a="vol"></div>
+<dialog id="lb"><span id="frame"><img alt=""></span><br><button class="btn" data-go="-1" data-a="prev">‹</button><button class="btn" data-go="0" data-a="close">✕</button><button class="btn" data-go="1" data-a="next">›</button></dialog>
+<div id="toast" role="status"></div>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
