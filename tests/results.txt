@@ -1,0 +1,194 @@
+152 checks, 0 failed. Chromium 159.0.8154.112. Language numbers: 0 English, 1 Arabic, 2 French.
+
+PASS  320x568 open button on screen
+PASS  layout, letters and cards open, 320x568 lang0 []
+PASS  layout, letters and cards open, 320x568 lang1 []
+PASS  layout, letters and cards open, 320x568 lang2 []
+PASS  320 []
+PASS  360x640 open button on screen
+PASS  layout, letters and cards open, 360x640 lang0 []
+PASS  layout, letters and cards open, 360x640 lang1 []
+PASS  layout, letters and cards open, 360x640 lang2 []
+PASS  360 []
+PASS  390x844 open button on screen
+PASS  layout, letters and cards open, 390x844 lang0 []
+PASS  layout, letters and cards open, 390x844 lang1 []
+PASS  layout, letters and cards open, 390x844 lang2 []
+PASS  390 []
+PASS  430x932 open button on screen
+PASS  layout, letters and cards open, 430x932 lang0 []
+PASS  layout, letters and cards open, 430x932 lang1 []
+PASS  layout, letters and cards open, 430x932 lang2 []
+PASS  430 []
+PASS  844x390 open button on screen
+PASS  layout, letters and cards open, 844x390 lang0 []
+PASS  layout, letters and cards open, 844x390 lang1 []
+PASS  layout, letters and cards open, 844x390 lang2 []
+PASS  844 []
+PASS  768x1024 open button on screen
+PASS  layout, letters and cards open, 768x1024 lang0 []
+PASS  layout, letters and cards open, 768x1024 lang1 []
+PASS  layout, letters and cards open, 768x1024 lang2 []
+PASS  768 []
+PASS  1440x900 open button on screen
+PASS  layout, letters and cards open, 1440x900 lang0 []
+PASS  layout, letters and cards open, 1440x900 lang1 []
+PASS  layout, letters and cards open, 1440x900 lang2 []
+PASS  1440 []
+PASS  music.mp3 playing
+PASS  pause
+PASS  resume
+PASS  volume
+PASS  nav #count 103.5
+PASS  nav #letter 103.9375
+PASS  nav #secretS 104.015625
+PASS  nav #gallery 104.09375
+PASS  nav #cake 103.953125
+PASS  nav #fire 103.546875
+PASS  nav #cats 103.71875
+PASS  nav #gifts 104.3125
+PASS  discover button
+PASS  home link
+PASS  music.mp3 lasts 46 s
+PASS  3 new kittens shown in cat corner
+PASS  #letter open
+PASS  #letter close
+PASS  #secretS open
+PASS  #secretS close
+PASS  18 gallery pictures
+PASS  picture 0
+PASS  picture 1
+PASS  picture 2
+PASS  picture 3
+PASS  picture 4
+PASS  picture 5
+PASS  picture 6
+PASS  picture 7
+PASS  picture 8
+PASS  picture 9
+PASS  picture 10
+PASS  picture 11
+PASS  picture 12
+PASS  picture 13
+PASS  picture 14
+PASS  picture 15
+PASS  picture 16
+PASS  picture 17
+PASS  next
+PASS  prev
+PASS  arrow
+PASS  zoom
+PASS  close
+PASS  light 14
+PASS  blow
+PASS  tap cake
+PASS  fireworks
+PASS  #catCards
+PASS  #catCards 0
+PASS  #catCards 0 close
+PASS  #catCards 1
+PASS  #catCards 1 close
+PASS  #catCards 2
+PASS  #catCards 2 close
+PASS  #catCards 3
+PASS  #catCards 3 close
+PASS  #giftCards
+PASS  #giftCards 0
+PASS  #giftCards 0 close
+PASS  #giftCards 1
+PASS  #giftCards 1 close
+PASS  #giftCards 2
+PASS  #giftCards 2 close
+PASS  #giftCards 3
+PASS  #giftCards 3 close
+PASS  #giftCards 4
+PASS  #giftCards 4 close
+PASS  dir 1
+PASS  dir 2
+PASS  dir 0
+PASS  untranslated None
+PASS  language saved
+PASS  before
+PASS  midnight rollover
+PASS  day heading
+PASS  after
+PASS  reduced motion: still card, no particles
+PASS  reduced motion: close button
+PASS  reduced motion: cake wish card
+PASS  reduced motion: Escape closes
+PASS  reduced motion: birthday-day card
+PASS  synth fallback
+PASS  file:// music
+PASS  file []
+PASS  missing bedroom.svg
+PASS  missing bouquet-s.webp
+PASS  missing crown.webp
+PASS  missing fireworks-s.webp
+PASS  missing rose-s.webp
+PASS  missing cake.webp
+PASS  missing music.mp3
+PASS  missing arch-s.webp
+PASS  missing envelope.webp
+PASS  missing kitten-s.webp
+PASS  missing envelope-s.webp
+PASS  missing rose.webp
+PASS  missing kitten-cup.svg
+PASS  missing gift-s.webp
+PASS  missing kitten.webp
+PASS  missing butterflies.svg
+PASS  missing cake-s.webp
+PASS  missing paw.webp
+PASS  missing fireworks.webp
+PASS  missing bouquet.webp
+PASS  missing arch.webp
+PASS  missing kitten-box.svg
+PASS  missing bow.webp
+PASS  missing gift.webp
+PASS  missing paw-s.webp
+PASS  missing crown-s.webp
+PASS  missing castle.webp
+PASS  missing kitten-sleep.svg
+PASS  missing castle-s.webp
+PASS  missing neon.webp
+PASS  missing bow-s.webp
+PASS  missing neon-s.webp
+
+Files tested (sha256 start, bytes, path)
+c579bce516a4001d      761  README.md
+7bf8384f026d668d    11640  app.js
+e67b6ecd3ffd153e    62086  assets/arch-s.webp
+723179de96da1829   127176  assets/arch.webp
+33fb2ffcc08edd37     2678  assets/bedroom.svg
+f7a2f1f556863b7c    43898  assets/bouquet-s.webp
+977ea69f6d70010c    91290  assets/bouquet.webp
+e2d6a7187fbb9452    28410  assets/bow-s.webp
+6b0cf818317616d3    62858  assets/bow.webp
+bff767e7d47675c1     5666  assets/butterflies.svg
+30c8ba9528a7aa01    68374  assets/cake-s.webp
+c6bdccc6bc2a6cc1   146370  assets/cake.webp
+5b60fd5ba6326252    79414  assets/castle-s.webp
+ccb9b141a647e29c   166322  assets/castle.webp
+c9a070b364dc2d95    41218  assets/crown-s.webp
+f2784e61f44d1d64    86740  assets/crown.webp
+42f7299e9eeb07dc    40554  assets/envelope-s.webp
+335626e9a25ba536    83468  assets/envelope.webp
+fc5462efc64e94ac    70918  assets/fireworks-s.webp
+1d65fbe2609b5f32   148834  assets/fireworks.webp
+c08dbbc084f61b7e    45788  assets/gift-s.webp
+a69e4f5de9a259cc    94790  assets/gift.webp
+8736134cb28e1093     3415  assets/kitten-box.svg
+3ada1248afbb1a33     3520  assets/kitten-cup.svg
+d8ed8afb89d62430    46440  assets/kitten-s.webp
+aab046078717e9fc     3338  assets/kitten-sleep.svg
+5d8edaecfb182d3a   100552  assets/kitten.webp
+d99ae8293388312c   652113  assets/music.mp3
+133c015650892b72    31054  assets/neon-s.webp
+36513f7dda8baadb    66204  assets/neon.webp
+a6b453373a702102    17940  assets/paw-s.webp
+2d3e35f9ca3f24a0    40068  assets/paw.webp
+d374ee16dd907417    41406  assets/rose-s.webp
+b2c19e803eea6350    85888  assets/rose.webp
+52241f1546c7efed     8452  config.js
+9f75319eed5c4e57     3031  index.html
+63f24a66acb1a8d3     7108  style.css
+0120a18da23fcd5c     8776  tests/test_site.py
